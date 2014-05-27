@@ -1,3 +1,17 @@
+## Forthcoming Speakers
+
+Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) for more contact details.
+
+* David Morgantini
+  * *Potential Topic:* Microservices
+* [Hetal Patel](https://twitter.com/Hetal_Patel)
+* Matteo Borin
+* [Robert Taylor](https://twitter.com/roberttaylor426)
+  * *Potential Topic:* Robobinding
+* [Samir Talwar](https://twitter.com/SamirTalwar)
+  * *Title:* Stringly Typed
+  * *Description:* Strings suck. They don't give you any information about what you can and can't do, and you can put literally anything in them. I'd go so far as to say that after null, strings are the single biggest cause of bugs (though concurrency is a close contender). So let's stop using them. And when we have to, we'll make sure they can't just float around anywhere.
+
 ## Previous Talks
 
 <table>
