@@ -1,0 +1,47 @@
+## Previous Talks
+
+<table>
+    <tr>
+        <th>Session</th>
+        <th>Date</th>
+        <th>Link to Videos</th>
+        <th>Title</th>
+        <th>Speaker</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">3</td>
+        <td rowspan="2">2014-05-15</td>
+        <td rowspan="2"><a href="https://skillsmatter.com/meetups/6396-feeling-code-bridging-the-diversity-gap">Link</a></td>
+        <td>Feeling Code</td>
+        <td><a href="https://twitter.com/guy127917">Guy Burton</a></td>
+    </tr>
+    <tr>
+        <td>Bridging the diversity gap</td>
+        <td><a href="https://twitter.com/despo">Despo Pentara</a></td>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">2</td>
+        <td rowspan="2">2014-04-17</td>
+        <td rowspan="2"><a href="https://skillsmatter.com/meetups/6340-efficient-coding-10-top-tips-for-good-object-oriented-programming">Link</a></td>
+        <td>Efficient coding</td>
+        <td>Ben Arroyo</td>
+    </tr>
+    <tr>
+        <td>10 Top Tips for Good Object-Oriented Programming</td>
+        <td><a href="https://twitter.com/alastairs">Alastair Smith</a></td>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">1</td>
+        <td rowspan="2">2014-03-20</td>
+        <td rowspan="2"><a href="https://skillsmatter.com/meetups/6288-community-talks-1-evolutionary-scaling-fp-and-oop">Link</a></td>
+        <td>Evolutionary scaling, or why software architecture causes more problems than it solves</td>
+        <td>Lukasz Szyrmer</td>
+    </tr>
+    <tr>
+        <td>Twins: FP and OOP</td>
+        <td><a href="https://twitter.com/RichardWarburto">Richard Warburton</a></td>
+    </tr>
+</table>
