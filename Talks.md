@@ -4,7 +4,6 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
 
 * David Morgantini
   * Microservices
-  * Pairing
 * [Hetal Patel](https://twitter.com/Hetal_Patel)
 * Matteo Borin
 * [Robert Taylor](https://twitter.com/roberttaylor426)
@@ -13,12 +12,8 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
   * Highly Strung
 * Abid Quereshi
   * Lean Software Factories
-* Adam Kosiński
-  * A Unit Testing Swiss Army Knife
 * Mat Carey
-* Mani Sarkar
 * Peter Hilton
-  * How to name things: the solution to the hardest problem in programming
   * *Potential Topic:* Creative writing for software craftsmen
 * Paul Gerrard
   * New Model for Testing 
@@ -32,6 +27,30 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
         <th>Link to Videos</th>
         <th>Title</th>
         <th>Speaker</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">7 (Proposed)</td>
+        <td rowspan="2">2014-10-16</td>
+        <td rowspan="2">&nbsp;</td>
+        <td>How to be more effective at pair programming</td>
+        <td><a href="https://twitter.com/dmorgantini">David Morgantini</a></td>
+    </tr>
+    <tr>
+        <td>Refactoring specifications</td>
+        <td><a href="https://twitter.com/theNeomatrix369">Mani Sarkar</a></td>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">6 (Proposed)</td>
+        <td rowspan="2">2014-09-18</td>
+        <td rowspan="2">&nbsp;</td>
+        <td>How to name things: the solution to the hardest problem in programming</td>
+        <td><a href="https://twitter.com/PeterHilton">Peter Hilton</a></td>
+    </tr>
+    <tr>
+        <td>A Unit Testing Swiss Army Knife</td>
+        <td><a href="https://twitter.com/adk0s">Adam Kosiński</a></td>
     </tr>
 
     <tr>
