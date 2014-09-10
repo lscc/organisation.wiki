@@ -38,7 +38,7 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     </tr>
     <tr>
         <td>Refactoring specifications</td>
-        <td><a href="https://twitter.com/theNeomatrix369">Mani Sarkar</a></td>
+        <td><a href="https://twitter.com/theNeomatrix369">Mani Sarkar</a> <strong>(Unconfirmed)</strong></td>
     </tr>
 
     <tr>
