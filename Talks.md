@@ -35,6 +35,30 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     </tr>
 
     <tr>
+        <td rowspan="2" align="right">5</td>
+        <td rowspan="2">2014-08-20</td>
+        <td rowspan="2"><a href="https://www.skillsmatter.com/meetups/6520-london-software-craftsmanship-community-august-meetup">Link</a></td>
+        <td>Application as data flow</td>
+        <td><a href="https://twitter.com/tehmou">Timo Tuominen</a></td>
+    </tr>
+    <tr>
+        <td>Microservices: the early days and now</td>
+        <td><a href="https://twitter.com/javame">Antonio Terreno</a></td>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">4</td>
+        <td rowspan="2">2014-07-17</td>
+        <td rowspan="2"><a href="https://skillsmatter.com/meetups/6478-lambda-behave-writing-intellij-plugins-for-fun-and-profit">Link</a></td>
+        <td>Writing IntelliJ plugins for fun and profit</td>
+        <td><a href="https://twitter.com/dkandalov">Dmitry Kandalov</a></td>
+    </tr>
+    <tr>
+        <td><a href="http://richardwarburton.github.io/lambda-behave/">Lambda Behave</a>: A modern testing and behavioural specification framework for Java 8</td>
+        <td><a href="https://twitter.com/RichardWarburto">Richard Warburton</a></td>
+    </tr>
+
+    <tr>
         <td rowspan="2" align="right">3</td>
         <td rowspan="2">2014-05-15</td>
         <td rowspan="2"><a href="https://skillsmatter.com/meetups/6396-feeling-code-bridging-the-diversity-gap">Link</a></td>
