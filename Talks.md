@@ -3,23 +3,25 @@
 Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) for more contact details.
 
 * David Morgantini
-  * *Potential Topic:* Microservices
+  * Microservices
+  * Pairing
 * [Hetal Patel](https://twitter.com/Hetal_Patel)
 * Matteo Borin
 * [Robert Taylor](https://twitter.com/roberttaylor426)
   * *Potential Topic:* Robobinding
 * [Samir Talwar](https://twitter.com/SamirTalwar)
-  * Stringly Typed
-* Adam Kosiński
-  * *Potential Topic:* A Unit Testing Swiss Army Knife
+  * Highly Strung
 * Abid Quereshi
-  * *Potential Topic:* Lean Software Factories.
+  * Lean Software Factories
+* Adam Kosiński
+  * A Unit Testing Swiss Army Knife
 * Mat Carey
 * Mani Sarkar
 * Peter Hilton
+  * How to name things: the solution to the hardest problem in programming
   * *Potential Topic:* Creative writing for software craftsmen
 * Paul Gerrard
-  * *Potential Topic:* New Model for Testing 
+  * New Model for Testing 
 
 ## Previous Talks
 
