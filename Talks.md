@@ -15,8 +15,6 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
 * Mat Carey
 * Peter Hilton
   * *Potential Topic:* Creative writing for software craftsmen
-* Paul Gerrard
-  * New Model for Testing 
 
 ## Upcoming Talks
 
@@ -35,8 +33,19 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
         <td><a href="https://twitter.com/dmorgantini">David Morgantini</a></td>
     </tr>
     <tr>
+        <td>New Model for Testing </td>
+        <td>Paul Gerrard</td>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">8</td>
+        <td rowspan="2">2014-11-20</td>
         <td>Refactoring specifications</td>
-        <td><a href="https://twitter.com/theNeomatrix369">Mani Sarkar</a> <strong>(Unconfirmed)</strong></td>
+        <td><a href="https://twitter.com/theNeomatrix369">Mani Sarkar</a></td>
+    </tr>
+    <tr>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
     </tr>
 </table>
 
