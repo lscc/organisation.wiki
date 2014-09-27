@@ -18,6 +18,28 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
 * Paul Gerrard
   * New Model for Testing 
 
+## Upcoming Talks
+
+<table>
+    <tr>
+        <th>Session</th>
+        <th>Date</th>
+        <th>Title</th>
+        <th>Speaker</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">7</td>
+        <td rowspan="2">2014-10-16</td>
+        <td>How to be more effective at pair programming</td>
+        <td><a href="https://twitter.com/dmorgantini">David Morgantini</a></td>
+    </tr>
+    <tr>
+        <td>Refactoring specifications</td>
+        <td><a href="https://twitter.com/theNeomatrix369">Mani Sarkar</a> <strong>(Unconfirmed)</strong></td>
+    </tr>
+</table>
+
 ## Previous Talks
 
 <table>
@@ -30,21 +52,9 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     </tr>
 
     <tr>
-        <td rowspan="2" align="right">7 (Proposed)</td>
-        <td rowspan="2">2014-10-16</td>
-        <td rowspan="2">&nbsp;</td>
-        <td>How to be more effective at pair programming</td>
-        <td><a href="https://twitter.com/dmorgantini">David Morgantini</a></td>
-    </tr>
-    <tr>
-        <td>Refactoring specifications</td>
-        <td><a href="https://twitter.com/theNeomatrix369">Mani Sarkar</a> <strong>(Unconfirmed)</strong></td>
-    </tr>
-
-    <tr>
-        <td rowspan="2" align="right">6 (Proposed)</td>
+        <td rowspan="2" align="right">6</td>
         <td rowspan="2">2014-09-18</td>
-        <td rowspan="2">&nbsp;</td>
+        <td rowspan="2"><a href="https://skillsmatter.com/meetups/6558-how-to-name-things-a-swiss-army-knife-for-readable-tests">Link</a></td>
         <td>How to name things: the solution to the hardest problem in programming</td>
         <td><a href="https://twitter.com/PeterHilton">Peter Hilton</a></td>
     </tr>
