@@ -8,14 +8,6 @@
  Pivotal Labs   |      |                                     |
  Valtech        |      |                                     |
 
-Venues:
-
-- Aspect Capital
-- DigitasLBi
-- OpenTable
-- Pivotal Labs
-- Valtech
-
 Experienced Facilitators:
 
 - Abid Quereshi
