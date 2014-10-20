@@ -11,6 +11,7 @@ Venues:
 Experienced Facilitators:
 
 - Abid Quereshi
+- Guy Burton
 - Samir Talwar
 - Mashooq Badar
 - Tom Brand (as backup)
