@@ -1,5 +1,13 @@
 ## 2014
 
+ Venue          | Host | Facilitator 1 (experience required) | Facilitator 2
+----------------|------|-------------------------------------|---------------
+ Aspect Capital |      |                                     |
+ DigitasLBi     |      |                                     |
+ OpenTable      |      |                                     |
+ Pivotal Labs   |      |                                     |
+ Valtech        |      |                                     |
+
 Venues:
 
 - Aspect Capital
