@@ -1,12 +1,12 @@
 ## 2014
 
- Venue          | Host | Facilitator 1 (experience required) | Facilitator 2
-----------------|------|-------------------------------------|---------------
- Aspect Capital |      |                                     |
- DigitasLBi     |      |                                     |
- OpenTable      |      |                                     |
- Pivotal Labs   |      |                                     |
- Valtech        |      |                                     |
+ Venue          | Host                  | Facilitator 1 (experience required) | Facilitator 2
+----------------|-----------------------|-------------------------------------|---------------
+ Aspect Capital | Guy Burton            | Guy Burton                          |
+ DigitasLBi     | Kateryna Ovsyannykova |                                     |
+ OpenTable      | Lukasz Lysiz          |                                     | Lukasz Lysiz
+ Pivotal Labs   | Tom Brand             |                                     |
+ Valtech        | Julian Ghionoiu       |                                     |
 
 Experienced Facilitators:
 
