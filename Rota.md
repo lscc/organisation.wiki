@@ -10,6 +10,10 @@
  Code & Coffee/Beer | 2014-10-24 | Alex Florescu  | Chris Jeffery
  Hands-on Session   | 2014-10-26 |                | 
 
+People who can't help out this month:
+
+ * *your name here, if necessary*
+
 ## October 2014
 
  Event              | Date       | Organiser 1    | Organiser 2
