@@ -1,3 +1,15 @@
+## November 2014
+
+ Event              | Date       | Organiser 1    | Organiser 2
+--------------------|------------|----------------|--------------------
+ Newsletter         | 2014-10-01 | Samir Talwar   | 
+ Code & Coffee/Beer | 2014-10-10 | Alex Florescu  | Chris Jeffery
+ Round Table        | 2014-10-11 | Tom Westmacott | 
+ Code Retreat       | 2014-11-15 | Samir Talwar   | 
+ Talks              | 2014-10-20 |                | 
+ Code & Coffee/Beer | 2014-10-24 | Alex Florescu  | Chris Jeffery
+ Hands-on Session   | 2014-10-26 |                | 
+
 ## October 2014
 
  Event              | Date       | Organiser 1    | Organiser 2
@@ -9,8 +21,3 @@
  Code & Coffee/Beer | 2014-10-27 | Alex Florescu  | Chris Jeffery
  Hands-on Session   | 2014-10-29 | Tom Brand      | Gonçalo Silva
 
-## November 2014
-
- Event              | Date       | Organiser 1  | Organiser 2
---------------------|------------|--------------|--------------------
- Code Retreat       | 2014-11-15 | Samir Talwar | *volunteer please*
