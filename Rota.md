@@ -8,7 +8,7 @@
  Code Retreat       | 2014-11-15 | Samir Talwar    | 
  Talks              | 2014-11-20 | Carlos Fernandez| 
  Code & Coffee/Beer | 2014-11-24 | Alex Florescu   | Chris Jeffery
- Hands-on Session   | 2014-11-26 |                 | 
+ Hands-on Session   | 2014-11-26 | Sandro Mancuso  | 
 
 People who can't help out this month:
 
