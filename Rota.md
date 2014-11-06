@@ -5,7 +5,7 @@
  Newsletter         | 2014-11-01 | Samir Talwar     | Toby Retallick
  Code & Coffee/Beer | 2014-11-10 | Alex Florescu    | Chris Jeffery
  Round Table        | 2014-11-11 | Tom Westmacott   | 
- Code Retreat       | 2014-11-15 | Samir Talwar     | 
+ Code Retreat       | 2014-11-15 | Samir Talwar     | Tom Brand
  Talks              | 2014-11-20 | Carlos Fernandez | Samir Talwar
  Code & Coffee/Beer | 2014-11-24 | Alex Florescu    | Chris Jeffery
  Hands-on Session   | 2014-11-26 | Sandro Mancuso   | 
