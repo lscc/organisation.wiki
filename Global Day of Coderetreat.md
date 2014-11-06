@@ -4,7 +4,7 @@
 ----------------|-----------------------|-----------------------------------------|---------------
  Aspect Capital | Guy Burton            | Guy Burton                              |
  DigitasLBi     | Kateryna Ovsyannykova |                                         |
- OpenTable      | Lukasz Lysiz          |                                         | Lukasz Lysiz
+ OpenTable      | Lukasz Lysik          |                                         | Lukasz Lysik
  Pivotal Labs   | Tom Brand             |                                         |
  Valtech        | Julian Ghionoiu       |                                         |
 
@@ -19,7 +19,7 @@ Experienced Facilitators:
 New Facilitators:
 
 - Georgina McFadyen
-- Lukasz Lysiz (OpenTable)
+- Lukasz Lysik (OpenTable)
 - Pedro Santos
 - Rob Taylor
 - 2 people from Valtech
