@@ -11,6 +11,7 @@
 Places to call:
 
 * Cambridge, UK ([Alastair Smith](https://twitter.com/alastairs))
+* Boston, USA (Stephen Vance)
 * Seattle, USA ([Andy Parker](https://twitter.com/zaphod42))
 * Utah, USA ([Mike Clement](https://twitter.com/mdclement))
 * Vienna, Austria ([Alex Bolboaca](https://twitter.com/alexboly))
