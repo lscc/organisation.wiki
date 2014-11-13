@@ -4,14 +4,13 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
 
 * David Morgantini
   * Microservices
-* [Hetal Patel](https://twitter.com/Hetal_Patel)
 * Matteo Bonin
 * [Robert Taylor](https://twitter.com/roberttaylor426)
   * *Potential Topic:* Robobinding
 * [Samir Talwar](https://twitter.com/SamirTalwar)
   * Highly Strung
 * Abid Quereshi
-  * Lean Software Factories
+  * *Potential Topic:* Lean Software Factories
 * Mat Carey
 * Peter Hilton
   * *Potential Topic:* Creative writing for software craftsmen
