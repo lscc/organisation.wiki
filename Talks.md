@@ -14,7 +14,8 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
   * Lean Software Factories
 * Mat Carey
 * Peter Hilton
-  * *Potential Topic:* Creative writing for software craftsmen and How to write good comments
+  * *Potential Topic:* Creative writing for software craftsmen
+  * *Potential Topic:* How to write good comments
 
 ## Upcoming Talks
 
