@@ -27,25 +27,14 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     </tr>
 
     <tr>
-        <td rowspan="2" align="right">7</td>
-        <td rowspan="2">2014-10-16</td>
-        <td>How to be more effective at pair programming</td>
-        <td><a href="https://twitter.com/dmorgantini">David Morgantini</a></td>
-    </tr>
-    <tr>
-        <td>New Model for Testing </td>
-        <td>Paul Gerrard</td>
-    </tr>
-
-    <tr>
         <td rowspan="2" align="right">8</td>
-        <td rowspan="2">2014-11-20</td>
-        <td>Refactoring specifications</td>
-        <td><a href="https://twitter.com/theNeomatrix369">Mani Sarkar</a></td>
+        <td rowspan="2">2014-11-18</td>
+        <td>Implementing eventsourcing with PHP and MongoDB</td>
+        <td>Jacopo Nardiello</td>
     </tr>
     <tr>
-        <td>&nbsp;</td>
-        <td>&nbsp;</td>
+        <td></td>
+        <td>Derek Jones</td>
     </tr>
 </table>
 
@@ -58,6 +47,18 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
         <th>Link to Videos</th>
         <th>Title</th>
         <th>Speaker</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">7</td>
+        <td rowspan="2">2014-10-16</td>
+        <td rowspan="2"><a href="https://skillsmatter.com/meetups/6589-lscc-talks-7">Link</a></td>
+        <td>How to be more effective at pair programming</td>
+        <td><a href="https://twitter.com/dmorgantini">David Morgantini</a></td>
+    </tr>
+    <tr>
+        <td>New Model for Testing </td>
+        <td><a href="https://skillsmatter.com/legacy_profile/paul-gerrard">Paul Gerrard</a></td>
     </tr>
 
     <tr>
