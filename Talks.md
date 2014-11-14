@@ -30,7 +30,7 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
 
     <tr>
         <td rowspan="2" align="right">8</td>
-        <td rowspan="2">2014-11-18</td>
+        <td rowspan="2">2014-11-20</td>
         <td></td>
         <td></td>
     </tr>
