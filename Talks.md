@@ -12,9 +12,11 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
 * Abid Quereshi
   * *Potential Topic:* Lean Software Factories
 * Mat Carey
-* Peter Hilton
+* Peter Hilton (December 2014, leaving the country in January)
   * *Potential Topic:* Creative writing for software craftsmen
   * *Potential Topic:* How to write good comments
+* Jacopo Nardiello (January 2015)
+  * *Potential Topic:* Implementing eventsourcing with PHP and MongoDB
 
 ## Upcoming Talks
 
@@ -29,11 +31,11 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     <tr>
         <td rowspan="2" align="right">8</td>
         <td rowspan="2">2014-11-18</td>
-        <td>Implementing eventsourcing with PHP and MongoDB</td>
-        <td>Jacopo Nardiello</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
-        <td></td>
+        <td>Empirical software engineering will soon be 10 years old.</td>
         <td>Derek Jones</td>
     </tr>
 </table>
