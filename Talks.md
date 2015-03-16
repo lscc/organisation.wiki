@@ -9,8 +9,6 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
   * *Potential Topic:* Robobinding
 * [Samir Talwar](https://twitter.com/SamirTalwar)
   * Highly Strung
-* Abid Quereshi
-  * *Potential Topic:* Lean Software Factories
 * Mat Carey
 * Peter Hilton (December 2014, leaving the country in January)
   * *Potential Topic:* Creative writing for software craftsmen
@@ -31,12 +29,12 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     <tr>
         <td rowspan="2" align="right">8</td>
         <td rowspan="2">2014-11-20</td>
-        <td></td>
-        <td></td>
+        <td>Lean Software Factories</td>
+        <td>Abid Quereshi</td>
     </tr>
     <tr>
-        <td>Empirical software engineering will soon be 10 years old.</td>
-        <td>Derek Jones</td>
+        <td></td>
+        <td></td>
     </tr>
 </table>
 
@@ -51,6 +49,17 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
         <th>Speaker</th>
     </tr>
 
+    <tr>
+        <td rowspan="2" align="right">7</td>
+        <td rowspan="2">2014-11-20</td>
+        <td rowspan="2"><a href="http://www.meetup.com/london-software-craftsmanship/events/218754903/">Link</a></td>
+        <td>Lean Software Factories</td>
+        <td>Abid Quereshi</td>
+    </tr>
+    <tr>
+        <td>Empirical software engineering will soon be 10 years old.</td>
+        <td>Derek Jones</td>
+    </tr>
     <tr>
         <td rowspan="2" align="right">7</td>
         <td rowspan="2">2014-10-16</td>
