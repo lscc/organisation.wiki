@@ -2,6 +2,23 @@
 
 Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) for more contact details.
 
+* Sanjoy Roy (contact: 11/04/2015 - wants to speak on: 16/04/2015)
+  * Didn't specify the talk. 
+
+* Jorge Gueorguiev Garcia - Akira (contact: 12/03/2015 - wants to speak on: 1st or 16th of April)
+  * "It's a screw" - about using the right tool, instead of just using the tool that we know/are comfortable with.
+
+* Santhakumar Rajasekar (contact: 11/03/2015 - wants to speak on: 16/04/2015)
+  * How to Scale your application with No SQL with Cassandra
+
+* Nalla Pitchandy (contact: 11/03/2015 - wants to speak on: 01/04/2015)
+  * XyloTap.com which is a Test acceleration platform based on Model based Testing and uses BDD and Selenium 
+
+* Damien Allison (contact: 12/03/2015)
+  * Creating reliable software in a startup environment.
+  * Hack projects for Konan and profit.
+  * Protobuf persistence and CRUD features and the evolution of proto-queue (see github projects)
+
 * David Morgantini
   * Microservices
 * Matteo Bonin
@@ -10,9 +27,6 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
 * [Samir Talwar](https://twitter.com/SamirTalwar)
   * Highly Strung
 * Mat Carey
-* Peter Hilton (December 2014, leaving the country in January)
-  * *Potential Topic:* Creative writing for software craftsmen
-  * *Potential Topic:* How to write good comments
 * Jacopo Nardiello (January 2015)
   * *Potential Topic:* Implementing eventsourcing with PHP and MongoDB
 
