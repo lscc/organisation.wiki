@@ -57,6 +57,18 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
         <td></td>
         <td></td>
     </tr>
+
+    <tr>
+        <td rowspan="2" align="right">12</td>
+        <td rowspan="2">2015-04-16</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+
 </table>
 
 ## Previous Talks
