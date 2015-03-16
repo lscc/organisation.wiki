@@ -50,7 +50,15 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     </tr>
 
     <tr>
-        <td rowspan="2" align="right">7</td>
+        <td align="right">9</td>
+        <td>2015-01-15</td>
+        <td><a href="http://www.meetup.com/london-software-craftsmanship/events/219641349/">Link</a></td>
+        <td>One Weird Trick for Making Perfect Software </td>
+        <td>Pieter Hintjens</td>
+    </tr>
+
+    <tr>
+        <td rowspan="2" align="right">8</td>
         <td rowspan="2">2014-11-20</td>
         <td rowspan="2"><a href="http://www.meetup.com/london-software-craftsmanship/events/218754903/">Link</a></td>
         <td>Lean Software Factories</td>
@@ -60,6 +68,7 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
         <td>Empirical software engineering will soon be 10 years old.</td>
         <td>Derek Jones</td>
     </tr>
+
     <tr>
         <td rowspan="2" align="right">7</td>
         <td rowspan="2">2014-10-16</td>
