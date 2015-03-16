@@ -2,6 +2,9 @@
 
 Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) for more contact details.
 
+* David Genn (contact: 11/03/2015 - wants to speak on: 16/03/2015)
+  * Migrating to Continuous Delivery in the world of financial trading
+
 * Halima Koundi (contact: 13/03/2015)
   * Design Patterns (beginners level)
 
