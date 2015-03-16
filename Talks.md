@@ -50,6 +50,14 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     </tr>
 
     <tr>
+        <td align="right">10</td>
+        <td>2015-02-16</td>
+        <td><a href="http://www.meetup.com/london-software-craftsmanship/events/220459894/">Link</a></td>
+        <td>Taking back BDD</td>
+        <td>Konstantin Kudryashov</td>
+    </tr>
+
+    <tr>
         <td align="right">9</td>
         <td>2015-01-15</td>
         <td><a href="http://www.meetup.com/london-software-craftsmanship/events/219641349/">Link</a></td>
