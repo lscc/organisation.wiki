@@ -48,10 +48,10 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     </tr>
 
     <tr>
-        <td rowspan="2" align="right">8</td>
-        <td rowspan="2">2014-11-20</td>
-        <td>Lean Software Factories</td>
-        <td>Abid Quereshi</td>
+        <td rowspan="2" align="right">11</td>
+        <td rowspan="2">2015-04-01</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td></td>
