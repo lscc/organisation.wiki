@@ -2,6 +2,13 @@
 
 Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) for more contact details.
 
+* Sergio Oliver (11/03/2015)
+  * _Waiting for details about the talk._ 
+
+* Ra-el Peters (contact: 11/03/2015)
+  * Using Microservices to stop adding to a legacy code base or When You Realise Your Digging Yourself into a Hole: Stop Digging.
+  * Introducing Continuous Delivery in an Agile Adverse Environment.
+
 * Sanjoy Roy (contact: 11/04/2015 - wants to speak on: 16/04/2015)
   * Didn't specify the talk. 
 
