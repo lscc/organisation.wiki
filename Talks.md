@@ -2,7 +2,10 @@
 
 Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) for more contact details.
 
-* Sergio Oliver (11/03/2015)
+* Halima Koundi (contact: 13/03/2015)
+  * Design Patterns (beginners level)
+
+* Sergio Oliver (contact: 11/03/2015)
   * _Waiting for details about the talk._ 
 
 * Ra-el Peters (contact: 11/03/2015)
