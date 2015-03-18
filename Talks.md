@@ -56,12 +56,12 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
     <tr>
         <td rowspan="2" align="right">11</td>
         <td rowspan="2">2015-04-01</td>
-        <td></td>
-        <td></td>
+        <td>Microservices</td>
+        <td>Sam Elamin</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>It's a screw</td>
+        <td>Jorge Gueorguiev Garcia - Akira</td>
     </tr>
 
     <tr>
