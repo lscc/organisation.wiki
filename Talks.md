@@ -2,6 +2,9 @@
 
 Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) for more contact details.
 
+* Dave Mateer (contact: 12/03/2015 - wants to speak on: 16/03/2015)
+  * [Explore your favourite music with Spotify](http://www.dddsouthwest.com/Blog/Post/88/Session-Proposal--30,000,000+-songs!--Explore-your-favourite-music-with-Spotify%27s-JSON-Web-API,-MVC5,-Dapper-and-OAuth2)
+
 * David Genn (contact: 11/03/2015 - wants to speak on: 16/03/2015)
   * Migrating to Continuous Delivery in the world of financial trading
 
