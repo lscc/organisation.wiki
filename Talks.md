@@ -19,7 +19,7 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
   * Introducing Continuous Delivery in an Agile Adverse Environment.
 
 * Sanjoy Roy (contact: 11/04/2015 - wants to speak on: 16/04/2015)
-  * Didn't specify the talk. 
+  * Share his experience in developing reward system using Agile Architecture principles in Unibet
 
 * Santhakumar Rajasekar (contact: 11/03/2015 - wants to speak on: 16/04/2015)
   * How to Scale your application with No SQL with Cassandra
