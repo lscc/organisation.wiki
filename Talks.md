@@ -18,9 +18,6 @@ Emails and phone numbers withheld. Ask [Samir](https://twitter.com/SamirTalwar) 
 * Sanjoy Roy (contact: 11/04/2015 - wants to speak on: 16/04/2015)
   * Didn't specify the talk. 
 
-* Jorge Gueorguiev Garcia - Akira (contact: 12/03/2015 - wants to speak on: 1st or 16th of April)
-  * "It's a screw" - about using the right tool, instead of just using the tool that we know/are comfortable with.
-
 * Santhakumar Rajasekar (contact: 11/03/2015 - wants to speak on: 16/04/2015)
   * How to Scale your application with No SQL with Cassandra
 
