@@ -4,6 +4,7 @@
 
 Schedule: Third Thursday of each month
 Host: Gen Ashley and Ali Chaudhry at Skills Matter
+Organisers: Sandro Mancuso, Jacopo, Robert Firek, Denise Yu, Mashooq Badar
 Start Time: 18:30
 Kick-Off Time: ~18:40
 End Time: 20:00
