@@ -1,0 +1,7 @@
+# Sessions Organisation
+
+If you would like to organise/run one of our existing meetings, here are a few tips and how to's:
+
+Hands-On Session
+OpenSpace (old Roundtable)
+LSCC Talks
