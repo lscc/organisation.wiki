@@ -4,4 +4,4 @@ If you would like to organise/run one of our existing meetings, here are a few t
 
 * [Hands-On Session](https://github.com/lscc/organisation/wiki/Hands-On-Session)
 * [OpenSpace (old Roundtable)](https://github.com/lscc/organisation/wiki/OpenSpace)
-* LSCC Talks
+* [LSCC Talks](https://github.com/lscc/organisation/wiki/LSCC-Talks)
