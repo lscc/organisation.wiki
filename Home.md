@@ -1,3 +1,3 @@
 # LSCC Organisation
 
-Sessions organisation
+[Sessions Organisation](https://github.com/lscc/organisation/wiki/Sessions-Organisation)
