@@ -2,13 +2,13 @@
 
 # Talks
 
-Schedule: Third Thursday of each month
-Host: Gen Ashley and Ali Chaudhry at Skills Matter
-Organisers: Sandro Mancuso, Jacopo, Robert Firek, Denise Yu, Mashooq Badar
-Start Time: 18:30
-Kick-Off Time: ~18:40
-End Time: 20:00
-
+Schedule: Third Thursday of each month     
+Host: Gen Ashley and Ali Chaudhry at Skills Matter    
+Organisers: Sandro Mancuso, Jacopo, Robert Firek, Denise Yu, Mashooq Badar    
+Start Time: 18:30    
+Kick-Off Time: ~18:40    
+End Time: 20:00   
+  
 ## Four Weeks Before
 
   - [ ] Put out a call for two speakers, each with a half-hour talk. You will need:
