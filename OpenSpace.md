@@ -1,14 +1,10 @@
 # Evening Open Space
 
-Schedule: Second Tuesday of each month
-
-Host: Tom Westmacott at TIM Group
-
-Start Time: 18:30
-
-Kick-Off Time: ~19:00
-
-End Time: 21:00
+Schedule: Second Tuesday of each month     
+Host: Tom Westmacott at TIM Group     
+Start Time: 18:30     
+Kick-Off Time: ~19:00     
+End Time: 21:00     
 
 ## One Week Before
 
