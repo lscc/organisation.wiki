@@ -3,8 +3,8 @@
 # Talks
 
 Schedule: Third Thursday of each month     
-Host: Gen Ashley and Ali Chaudhry at Skills Matter    
-Organisers: Sandro Mancuso, Jacopo, Robert Firek, Denise Yu, Mashooq Badar    
+Host: Ali Chaudhry at Skills Matter    
+Organisers: Sandro Mancuso, Jacopo, Robert Firek, Denise Yu, Mashooq Badar, Ana Marchina   
 Start Time: 18:30    
 Kick-Off Time: ~18:40    
 End Time: 20:00   
@@ -24,7 +24,7 @@ End Time: 20:00
 ## Two Weeks Before
 
   - [ ] Send an email to Skills Matter with the following information:
-    - [ ] Event title (probably of the form "LSCC Talks #99")
+    - [ ] Event title (probably of the form "LSCC Talks / Month")
     - [ ] Event description (if necessary, otherwise just state that there is no description)
     - [ ] Relevant tags for the event (if necessary)
 
