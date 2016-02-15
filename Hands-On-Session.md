@@ -1,11 +1,17 @@
 # Hands-On Session Organisation
 
 Schedule: Last Wednesday of each month
+
 Host: Tom Brand at Pivotal Labs
-Organisers: Tom Brand, Alessandro Di Gioia, Mani Sarkar
+
+Organisers: Tom Brand, Alessandro Di Gioia, Mani Sarkar, Ana Marchina
+
 Start Time: 18:30
+
 Kick-Off Time: ~18:45
+
 End Time: 21:00
+
 
 ## Four Weeks Before
 
