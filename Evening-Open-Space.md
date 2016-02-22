@@ -1,5 +1,6 @@
 Schedule: Second Tuesday of each month     
-Host: Tom Westmacott at TIM Group     
+Host: Tom Westmacott and Nicole Rauch at TIM Group   
+Organiser: Ana Marchina  
 Start Time: 18:30     
 Kick-Off Time: ~19:00     
 End Time: 21:00     
