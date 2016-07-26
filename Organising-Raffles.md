@@ -13,4 +13,6 @@ How-to:
 - Share the shortened link to this form with the members who have RSVPed "Yes" for the event.
 - Also send out regular reminders to fill the form. Make sure enough details about the event are published on the Google Form.
 - Before the event for the evening starts remind everyone about the raffle highlighting the details about the sponsor and the prize.
-- Towards the end of the event, pick a winner (randomly chosen) from the list (use a random number generated system to pick the winner). Announce the winner, and send out the details on how the prize can be procured by the winner.
+- Towards the end of the event, pick a winner (randomly chosen*) from the list (use a random number generated system to pick the winner). Announce the winner, and send out the details on how the prize can be procured by the winner.
+
+* randomly chosen - use random.org to help generate a winner, particularly https://www.random.org/lists/ is a  helpful place to start to shuffle the names to generate a winner.
