@@ -53,6 +53,7 @@ End Time: 20:00
   - [ ] Introduce yourself to the technician and give them the running order
   - [ ] At 18:30, announce the *real* start time
   - [ ] Put out a call for any further lightning talks if there is still space
+  - [ ] Remind both the speakers and attendees about the Code of Conduct (https://communitycodeofconduct.com)
   - [ ] Ask the first speaker to get set up
   - [ ] Give a short introduction
   - When handing off to each speaker:
@@ -66,3 +67,17 @@ End Time: 20:00
       - Global Day of Coderetreat
   - [ ] Close up by thanking everyone
   - [ ] Take those who want a drink to the Skills Matter bar if it's open, or across the road if not
+
+## Being a Host/Facilitator
+
+- Summing Up:
+
+  - [ ] Remind the attendees before the event to update their RSVPs
+  - [ ] Remind them the above on the day
+  - [ ] Welcome them into the room at the venue on the day
+  - [ ] Remind both the speakers and attendees about the Code of Conduct (https://communitycodeofconduct.com), etc...
+  - [ ] Welcome the speakers, speak to them
+  - [ ] Make announcements about the talks for the evening
+  - [ ] During the different times of the evening announce the talks, thank the audience
+  - [ ] Do raffles and announce winners - when there is one and things like that.
+  
