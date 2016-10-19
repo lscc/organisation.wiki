@@ -11,8 +11,8 @@ Time: Any time before the event starts or in the middle of the event (during two
 How-to: 
 - A couple of weeks before any of the above sessions, create a [Google Form](http://www.wikihow.com/Create-a-Form-Using-Google-Drive) to gather the name and email address of the participants. 
 - Share the shortened link to this form with the members who have RSVPed "Yes" for the event on the day, at the event
-- Before the event for the evening remind everyone about the raffle highlighting the details about the sponsor and the prize, share the link to the participation form
-- Announce and share the link once more during the intermission
+- At the beginning of the event, remind everyone about the raffle highlighting the details about the sponsor and the prize, share the link to the participation form
+- Once more at half-way of the event, announce and share the link once more
 - Towards the end of the event, pick a winner (_randomly chosen_*) from the list (use a random number generated  to pick the winner). Announce the winner, and send out the details on how the prize can be procured by the winner
 
  *_randomly chosen_ - use http://random.org to help generate a winner, particularly https://www.random.org/lists/ is a  helpful place to start to shuffle the names to generate a winner.
