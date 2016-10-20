@@ -65,6 +65,7 @@ End Time: 20:00
       - LSCC events
       - SoCraTes UK (and other SoCraTes and SoCraTes-like events)
       - Global Day of Coderetreat
+      - Remind everyone to enter the raffle (if we have one that evening), and that a winner will be called out at the end of the second talk
   - [ ] Close up by thanking everyone
   - [ ] Take those who want a drink to the Skills Matter bar if it's open, or across the road if not
 
