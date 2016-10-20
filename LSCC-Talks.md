@@ -56,6 +56,7 @@ End Time: 20:00
   - [ ] Remind both the speakers and attendees about the Code of Conduct (https://communitycodeofconduct.com)
   - [ ] Ask the first speaker to get set up
   - [ ] Give a short introduction
+  - [ ] Mention about the raffle (if there is one), share links for attendees to enter it
   - When handing off to each speaker:
     - [ ] Check to see whether they are set up
     - [ ] Verify that the technician is ready to record
@@ -66,6 +67,7 @@ End Time: 20:00
       - SoCraTes UK (and other SoCraTes and SoCraTes-like events)
       - Global Day of Coderetreat
       - Remind everyone to enter the raffle (if we have one that evening), and that a winner will be called out at the end of the second talk
+  - [ ] Announce the winner of the raffle
   - [ ] Close up by thanking everyone
   - [ ] Take those who want a drink to the Skills Matter bar if it's open, or across the road if not
 
